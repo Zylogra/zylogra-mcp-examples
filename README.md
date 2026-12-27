@@ -1,5 +1,9 @@
 # Zylogra MCP Examples (`zylogra-mcp-examples`)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/tag/Zylogra/zylogra-mcp-examples?label=release)](https://github.com/Zylogra/zylogra-mcp-examples/tags)
+[![MCP](https://img.shields.io/badge/MCP-SSE-purple)](https://www.zylogra.com/docs)
+
 Ready-to-use **Model Context Protocol (MCP)** configuration templates for connecting **Cursor**, **Claude Desktop**, and **VS Code** to your [Zylogra](https://www.zylogra.com) workspace.
 
 ## Prerequisites
